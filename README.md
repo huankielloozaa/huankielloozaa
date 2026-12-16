@@ -1,10 +1,10 @@
 ![Maciej Uszyński | Computer Science Student](./github-banner.png)
 
 ```text
-maciej@pb-edu-pl
------------------
-OS:        Linux / Windows
-Host:      Bialystok University of Technology (CS)
-Languages: Rust, Python, C, JavaScript
-Focus:     Systems Programming, WebAssembly, Telemetry
-Status:    Building things & benchmarking laps
+   .--.      maciej@huankielloozaa
+  |o_o |     ---------------------
+  |:_/ |     Major:     Computer Science @ BUT (Białystok)
+ //   \ \    Core:      Rust • Python • C • WebAssembly
+(|     | )   Interests: Low-level systems, F1 telemetry, Linux
+/'\_   _/`\  Shell:     /bin/zsh
+\___)=(___/
